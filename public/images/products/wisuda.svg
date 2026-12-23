@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF8F0"/>
+      <stop offset="1" stop-color="#FDE2E9"/>
+    </linearGradient>
+    <linearGradient id="wrap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F4A7B9"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="80" cy="70" r="48" fill="#FFFFFF" opacity=".55"/>
+  <circle cx="330" cy="320" r="65" fill="#F4A7B9" opacity=".18"/>
+  <!-- wrapping cone -->
+  <path d="M125 185 L275 185 L220 355 L180 355 Z" fill="url(#wrap)" stroke="#D98C9B" stroke-width="2"/>
+  <path d="M110 175 L200 130 L290 175 L250 220 L150 220 Z" fill="#FFFDF9" stroke="#EBC3CE" stroke-width="2"/>
+  <!-- ribbon -->
+  <path d="M170 285 Q200 300 230 285 L226 302 Q200 315 174 302 Z" fill="#D98C9B"/>
+  <path d="M196 296 Q178 332 162 342 L176 348 Q195 325 200 304Z" fill="#C47283"/>
+  <path d="M204 296 Q222 332 238 342 L224 348 Q205 325 200 304Z" fill="#C47283"/>
+  <!-- foliage -->
+  <ellipse cx="145" cy="155" rx="18" ry="30" transform="rotate(-35 145 155)" fill="#89B391"/>
+  <ellipse cx="255" cy="152" rx="18" ry="30" transform="rotate(35 255 152)" fill="#78A482"/>
+  <ellipse cx="200" cy="128" rx="16" ry="26" fill="#9BC0A0"/>
+  <!-- grad roses & sunflower accent -->
+  <circle cx="170" cy="160" r="28" fill="#F4A7B9"/>
+  <circle cx="170" cy="160" r="18" fill="#D98C9B"/>
+  <circle cx="170" cy="160" r="8" fill="#B56576"/>
+  <circle cx="230" cy="160" r="26" fill="#FAD2DC"/>
+  <circle cx="230" cy="160" r="16" fill="#E8A2B2"/>
+  <circle cx="230" cy="160" r="7" fill="#C47283"/>
+  <!-- sunflower center top -->
+  <circle cx="200" cy="148" r="28" fill="#FBBF24" opacity=".95"/>
+  <circle cx="200" cy="148" r="14" fill="#78350F"/>
+  <!-- tiny graduation cap charm -->
+  <polygon points="200,72 240,90 200,108 160,90" fill="#4A3B40"/>
+  <rect x="180" y="98" width="40" height="14" rx="3" fill="#3B2E33"/>
+  <path d="M240 90 L240 120" stroke="#FBBF24" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="240" cy="123" r="4.5" fill="#FBBF24"/>
+</svg>
